@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "com.capslocklite.magnifier",
+  "name": "屏幕放大镜",
+  "version": "1.9.6",
+  "author": "CapsLock Lite 社区",
+  "description": "跟随鼠标的屏幕放大镜：支持 2×–8× 变焦，可调镜片尺寸、形状、跟随缓冲、投影与捕获排除。",
+  "license": "MIT",
+  "min_host_version": "1.32.1",
+  "source_sha256": "2c3b45aa4c9107e40070945e9544e722120acb12fe833de3b1cff5112eaa4d79",
+  "icon_sha256": "a582b5b04649035e609db0271ec3ab5b281ae81de24db0d3fe854e507fb01614"
+}
