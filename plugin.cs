@@ -165,7 +165,7 @@ namespace CapsLockLite.Plugins.Magnifier
 
         public string Id { get { return "com.capslocklite.magnifier"; } }
         public string Name { get { return "屏幕放大镜"; } }
-        public string Version { get { return "1.9.6"; } }
+        public string Version { get { return "1.9.7"; } }
         public string Author { get { return "CapsLock Lite 社区"; } }
         public string Description { get { return "跟随鼠标的放大镜镜片；倍数、尺寸、形状、缓冲与捕获选项在插件设置页调整。"; } }
 
