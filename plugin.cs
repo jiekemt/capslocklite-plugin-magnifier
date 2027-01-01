@@ -1,5 +1,5 @@
 // CapsLock Lite 屏幕放大镜插件
-// 版本：1.9.6
+// 版本：1.9.8
 // 适用：CapsLock Lite 1.3.0（插件契约 1）
 // 许可：MIT（见分发包内 LICENSE）
 //
@@ -165,7 +165,7 @@ namespace CapsLockLite.Plugins.Magnifier
 
         public string Id { get { return "com.capslocklite.magnifier"; } }
         public string Name { get { return "屏幕放大镜"; } }
-        public string Version { get { return "1.9.7"; } }
+        public string Version { get { return "1.9.8"; } }
         public string Author { get { return "CapsLock Lite 社区"; } }
         public string Description { get { return "跟随鼠标的放大镜镜片；倍数、尺寸、形状、缓冲与捕获选项在插件设置页调整。"; } }
 
@@ -186,7 +186,7 @@ namespace CapsLockLite.Plugins.Magnifier
             LensOptions o = LensService.Options;
             PluginSettingsSchema schema = new PluginSettingsSchema();
             schema.Title = "屏幕放大镜";
-            schema.Description = "调整镜片里的画面、跟随手感与显示行为。控件由 CapsLockLite 按当前六套主题统一绘制；每项修改立即作用到正在使用的镜片，并自动保存到放大镜原有配置。";
+            schema.Description = "调整镜片里的画面、跟随手感与显示行为。每项修改立即作用到正在使用的镜片，并自动保存到放大镜原有配置。";
             schema.UseHostStorage = false;
 
             PluginSettingsSection picture = new PluginSettingsSection();
